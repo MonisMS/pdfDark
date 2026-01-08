@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Dark Mode Converter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PDF Dark Mode Converter</h1>
+        
+        <div class="upload-area" id="uploadArea">
+            <input type="file" id="fileInput" class="file-input" accept=".pdf">
+            <button class="upload-button" id="uploadButton">Choose PDF File</button>
+            <p style="margin-top: 10px; color: #888; font-size: 0.9rem;">or drag and drop</p>
+        </div>
+
+        <div class="status" id="status"></div>
+        <div class="progress" id="progress"></div>
+        
+        <button class="download-button" id="downloadButton">Download Dark Mode PDF</button>
+
+        <div class="info">
+            <p>Upload a PDF to convert it to dark mode.</p>
+            <p>Processing happens entirely in your browser - no files are uploaded to any server.</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

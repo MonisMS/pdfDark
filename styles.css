@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+.upload-area {
+    border: 2px dashed #444;
+    border-radius: 12px;
+    padding: 60px 20px;
+    background: #222;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.upload-area:hover {
+    border-color: #666;
+    background: #2a2a2a;
+}
+
+.upload-area.dragover {
+    border-color: #4a9eff;
+    background: #2a3a4a;
+}
+
+.upload-button {
+    background: #4a9eff;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.upload-button:hover:not(:disabled) {
+    background: #3a8eef;
+}
+
+.upload-button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+.file-input {
+    display: none;
+}
+
+.status {
+    margin-top: 20px;
+    min-height: 24px;
+    font-size: 0.95rem;
+}
+
+.status.processing {
+    color: #4a9eff;
+}
+
+.status.error {
+    color: #ff6b6b;
+}
+
+.status.success {
+    color: #51cf66;
+}
+
+.progress {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.download-button {
+    background: #51cf66;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 20px;
+    display: none;
+}
+
+.download-button:hover {
+    background: #41bf56;
+}
+
+.download-button.visible {
+    display: inline-block;
+}
+
+.info {
+    margin-top: 30px;
+    font-size: 0.85rem;
+    color: #888;
+    line-height: 1.6;
+}
+
